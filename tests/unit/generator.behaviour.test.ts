@@ -385,7 +385,7 @@ describe('experimental', () => {
 });
 
 describe('nodeRejectionReason', () => {
-  const reason = (node: unknown, core: string | undefined = '1.14.4') => generator.nodeRejectionReason(node, core);
+  const reason = (node: unknown, core: string | undefined = '1.14.9') => generator.nodeRejectionReason(node, core);
   const fixture = (name: string) => nodeFixtures([name])[0];
 
   it('basic shape', () => {
@@ -428,7 +428,7 @@ describe('nodeRejectionReason', () => {
     const gecko = fixture('hy2-gecko');
     const message = 'obfs "gecko" requires sing-box 1.14.0 or newer (Settings → About → Upgrade Core)';
     expect(reason(gecko, '1.13.18')).toBe(message);
-    // Called directly: an explicit undefined would pick up `reason`'s default (1.14.4).
+    // Called directly: an explicit undefined would pick up `reason`'s default (1.14.9).
     expect(generator.nodeRejectionReason(gecko, undefined)).toBe(message);
     expect(reason(gecko, 'unknown')).toBe(message);
     expect(reason(gecko, '1.14.0-rc.5')).toBeNull();
@@ -533,7 +533,7 @@ describe('nodeRejectionReason', () => {
 });
 
 describe('Shadowsocks SIP003 plugins', () => {
-  const reason = (node: unknown) => generator.nodeRejectionReason(node, '1.14.4');
+  const reason = (node: unknown) => generator.nodeRejectionReason(node, '1.14.9');
   const withPlugin = (plugin: unknown, pluginOpts?: unknown): any => ({ ...ss('p'), plugin, pluginOpts });
   const NO_NAME = 'Shadowsocks plugin options have an option without a name';
   const DANGLING = 'Shadowsocks plugin options end with a backslash that escapes nothing';

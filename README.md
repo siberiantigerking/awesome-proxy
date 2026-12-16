@@ -58,7 +58,7 @@ Inspired by **nekoray**, built with modern web technology for a cleaner UI and e
 ```
 ┌─────────────────────┐     ┌─────────────────────┐     ┌──────────────────┐
 │   React Frontend    │────▶│   Node.js Backend   │────▶│   sing-box Core  │
-│  (Vite + Tailwind)  │◀────│  (Express + WS)     │◀────│   (v1.14.4)      │
+│  (Vite + Tailwind)  │◀────│  (Express + WS)     │◀────│   (v1.14.9)      │
 │   Port 5173         │     │   Port 3456 (local)  │     │   Binary         │
 └─────────────────────┘     └─────────────────────┘     └──────────────────┘
 ```
@@ -603,7 +603,7 @@ PC to bring everything with you.
 | Frontend | React 18, TypeScript, Tailwind CSS, Zustand, Recharts |
 | Backend | Node.js, Express, WebSocket (ws) |
 | QR / icons | qrcode-generator 2.0.4 (making QR codes, loaded only when the share dialog opens), jsQR (scanning), jimp + png-to-ico (build-time icon generation) |
-| Proxy core | sing-box 1.14.4 (upgradeable in-app) |
+| Proxy core | sing-box 1.14.9 (upgradeable in-app) |
 | Build tool | Vite 5 |
 | Desktop | Electron 31 |
 | Updates | electron-updater 6.1.9 (GitHub Releases) |

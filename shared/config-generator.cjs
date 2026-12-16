@@ -6,7 +6,7 @@
  *   - server/index.js   (web mode backend)
  *   - electron/main.ts  (Electron main process, via require)
  *
- * Target core: sing-box 1.14.x (bundled: 1.14.4); 1.13.x gets the gated
+ * Target core: sing-box 1.14.x (bundled: 1.14.9); 1.13.x gets the gated
  * fallback surface (see Core Version Gating).
  *
  * Schema notes (first verified against sing-box 1.13.12; every generated shape

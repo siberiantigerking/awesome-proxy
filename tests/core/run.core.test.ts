@@ -93,7 +93,7 @@ describe.skipIf(!HAS_CORE)(
           mixedPort: MIXED_PORT,
           separatePorts: false,
           allowLan: false,
-          coreVersion: '1.14.4',
+          coreVersion: '1.14.9',
           cacheFilePath: path.join(dir, `${run.id}-cache.db`),
           clashApi: { port: run.controllerPort, secret },
           ...(run.remoteDns ? { remoteDns: run.remoteDns } : {}),

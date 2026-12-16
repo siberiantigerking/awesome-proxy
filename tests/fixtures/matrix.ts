@@ -43,7 +43,7 @@ export const BASE_SETTINGS: GeneratorSettings = {
 
 /** Fields only the backend fills in. Fixed values so the snapshots are stable. */
 export const BACKEND_FIELDS = {
-  coreVersion: '1.14.4',
+  coreVersion: '1.14.9',
   // A fake path: `check` never opens the cache file.
   cacheFilePath: 'C:\\awesome-proxy-test\\cache.db',
   clashApi: { port: 19191, secret: 'f'.repeat(64) },
